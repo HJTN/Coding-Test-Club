@@ -24,8 +24,8 @@ void solution(int sr, int er, int sc, int ec)
     if ((er - sr) / 3 && (ec - sc) / 3)
     {
         solution(sr, (sr + er) / 3, sc, (sc + ec) / 3);
-        solution(sr, (sr + er) / 3, (sc + ec) / 3, 2 * ((sc + ec) / 3));
-        solution(sr, (sr + er) / 3, 2 * ((sc + ec) / 3), ec);
+        solution(sr, (sr + er) / 3, (sc + ec) / 3, 1 + ((sc + ec) / 3));
+        solution(sr, (sr + er) / 3, 1 + ((sc + ec) / 3), ec);
 
         solution((sr + er) / 3, 2 * ((sr + er) / 3), sc, (sc + ec) / 3);
         for (int i = (sr + er) / 3; i < 2 * ((sr + er) / 3); i++)
